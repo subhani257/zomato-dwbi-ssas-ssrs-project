@@ -1,4 +1,4 @@
-# 🍽️ Zomato DWBI Analytics Project
+# 🍽️ Zomato Data Warehouse & BI Project using SSAS, SSRS and Power BI
 
 ## 📌 Overview
 
